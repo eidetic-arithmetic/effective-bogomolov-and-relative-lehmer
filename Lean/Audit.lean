@@ -27,7 +27,29 @@ import FrobeniusRankBogomolovLehmer
 #print axioms FrobeniusRankBogomolovLehmer.lehmer_product_rearrangement
 #print axioms FrobeniusRankBogomolovLehmer.infinitely_many_primes_p_part
 
--- Module 3: MaximalConfigurations (Sections 6.1, 8, 9.3) — 11 unconditional declarations
+-- Module 3: EffectiveBogomolov (Section 4: Theorem B) — 20 unconditional declarations
+#print axioms FrobeniusRankBogomolovLehmer.mvpoly_telescoping_identity
+#print axioms FrobeniusRankBogomolovLehmer.mvpoly_bezoutian_at_zero
+#print axioms FrobeniusRankBogomolovLehmer.bezoutian_adjugate_vanishing
+#print axioms FrobeniusRankBogomolovLehmer.dim_stabilization_pigeonhole
+#print axioms FrobeniusRankBogomolovLehmer.obstruction_index_dimension_collapse
+#print axioms FrobeniusRankBogomolovLehmer.saturated_submodule_tensor_injective
+#print axioms FrobeniusRankBogomolovLehmer.verschiebung_generator_compression
+#print axioms FrobeniusRankBogomolovLehmer.finrank_direct_sum_mul
+#print axioms FrobeniusRankBogomolovLehmer.artin_ideal_power_corank
+#print axioms FrobeniusRankBogomolovLehmer.det_multilinear_low_rank_error_count
+#print axioms FrobeniusRankBogomolovLehmer.simple_variety_bezout_exponent
+#print axioms FrobeniusRankBogomolovLehmer.quadratic_sum_diff_identity
+#print axioms FrobeniusRankBogomolovLehmer.abelian_sum_map_surjective
+#print axioms FrobeniusRankBogomolovLehmer.division_cover_index_lower_bound
+#print axioms FrobeniusRankBogomolovLehmer.p1_monomial_canonical_sup_norm_le_one
+#print axioms FrobeniusRankBogomolovLehmer.p1_monomial_canonical_sup_norm_eq_one
+#print axioms FrobeniusRankBogomolovLehmer.multi_piece_interpolation_identity
+#print axioms FrobeniusRankBogomolovLehmer.parallelogram_height_shift
+#print axioms FrobeniusRankBogomolovLehmer.toric_triangle_height_shift
+#print axioms FrobeniusRankBogomolovLehmer.dimension_descent_tree_bound
+
+-- Module 4: MaximalConfigurations (Sections 6.1, 8, 9.3) — 11 unconditional declarations
 #print axioms FrobeniusRankBogomolovLehmer.pairEnergy_eq_half_sum
 #print axioms FrobeniusRankBogomolovLehmer.swap_energy_identity
 #print axioms FrobeniusRankBogomolovLehmer.extremal_tuple_cone_inequality
@@ -40,7 +62,7 @@ import FrobeniusRankBogomolovLehmer
 #print axioms FrobeniusRankBogomolovLehmer.elliptic_elementary_divisor_reduction
 #print axioms FrobeniusRankBogomolovLehmer.intermediate_field_descent_E
 
--- Module 4: SparsityAndCocycles (Sections 6.2, 7.3, 9) — 13 unconditional declarations
+-- Module 5: SparsityAndCocycles (Sections 6.2, 7.3, 9) — 13 unconditional declarations
 #print axioms FrobeniusRankBogomolovLehmer.commutator_congruence_identity
 #print axioms FrobeniusRankBogomolovLehmer.cayley_hamilton_two_by_two
 #print axioms FrobeniusRankBogomolovLehmer.two_by_two_pow_divisibility
@@ -55,7 +77,7 @@ import FrobeniusRankBogomolovLehmer
 #print axioms FrobeniusRankBogomolovLehmer.gauss_sparsity_lucas_choose_not_dvd
 #print axioms FrobeniusRankBogomolovLehmer.low_level_reduction_count
 
--- Module 6: Paper (Headline Theorems A–F wired to FrobeniusRankFramework; zero custom axioms)
+-- Module 7: Paper (Headline Theorems A–F wired to FrobeniusRankFramework; zero custom axioms)
 #print axioms FrobeniusRankBogomolovLehmer.theorem_A
 #print axioms FrobeniusRankBogomolovLehmer.theorem_B
 #print axioms FrobeniusRankBogomolovLehmer.theorem_C

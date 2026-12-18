@@ -1,5 +1,6 @@
 import FrobeniusRankBogomolovLehmer.MonomialAndRank
 import FrobeniusRankBogomolovLehmer.BogomolovAndCRT
+import FrobeniusRankBogomolovLehmer.EffectiveBogomolov
 import FrobeniusRankBogomolovLehmer.MaximalConfigurations
 import FrobeniusRankBogomolovLehmer.SparsityAndCocycles
 import FrobeniusRankBogomolovLehmer.Hypotheses

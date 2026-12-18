@@ -27,6 +27,40 @@
 'FrobeniusRankBogomolovLehmer.crt_field_index_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FrobeniusRankBogomolovLehmer.lehmer_product_rearrangement' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FrobeniusRankBogomolovLehmer.infinitely_many_primes_p_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.mvpoly_telescoping_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.mvpoly_bezoutian_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.bezoutian_adjugate_vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.dim_stabilization_pigeonhole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.obstruction_index_dimension_collapse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusRankBogomolovLehmer.saturated_submodule_tensor_injective' depends on axioms: [propext, Quot.sound]
+'FrobeniusRankBogomolovLehmer.verschiebung_generator_compression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusRankBogomolovLehmer.finrank_direct_sum_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.artin_ideal_power_corank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.det_multilinear_low_rank_error_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusRankBogomolovLehmer.simple_variety_bezout_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.quadratic_sum_diff_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.abelian_sum_map_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.division_cover_index_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusRankBogomolovLehmer.p1_monomial_canonical_sup_norm_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusRankBogomolovLehmer.p1_monomial_canonical_sup_norm_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusRankBogomolovLehmer.multi_piece_interpolation_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusRankBogomolovLehmer.parallelogram_height_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.toric_triangle_height_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.dimension_descent_tree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FrobeniusRankBogomolovLehmer.pairEnergy_eq_half_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FrobeniusRankBogomolovLehmer.swap_energy_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FrobeniusRankBogomolovLehmer.extremal_tuple_cone_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
