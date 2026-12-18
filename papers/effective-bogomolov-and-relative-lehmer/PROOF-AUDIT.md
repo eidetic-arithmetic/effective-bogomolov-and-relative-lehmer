@@ -1,6 +1,6 @@
 # Proof audit: Frobenius Rank, Effective Bogomolov, Obstruction-Index Lehmer, and Relative Elliptic Heights
 
-Numbers refer to the compiled manuscript (`Frobenius-Rank-Bogomolov-Lehmer-and-Relative-Elliptic-Heights.pdf`, 69 pages). Lean declaration names refer to the namespace `FrobeniusRankBogomolovLehmer` inside `Lean/FrobeniusRankBogomolovLehmer/` (Lean 4.36.0 and Mathlib v4.36.0), audited via `Lean/Audit.lean` (`MonomialAndRank.lean`, `BogomolovAndCRT.lean`, `MaximalConfigurations.lean`, `SparsityAndCocycles.lean`, `Hypotheses.lean`, and `Paper.lean`).
+Numbers refer to the compiled manuscript (`Frobenius-Rank-Bogomolov-Lehmer-and-Relative-Elliptic-Heights.pdf`, 70 pages). Lean declaration names refer to the namespace `FrobeniusRankBogomolovLehmer` inside `Lean/FrobeniusRankBogomolovLehmer/` (Lean 4.36.0 and Mathlib v4.36.0), audited via `Lean/Audit.lean` (`MonomialAndRank.lean`, `BogomolovAndCRT.lean`, `MaximalConfigurations.lean`, `SparsityAndCocycles.lean`, `Hypotheses.lean`, and `Paper.lean`).
 
 - **[L]** Formalized and verified in [Lean](../../Lean/) (Lean 4.36.0 and Mathlib v4.36.0; 53 audited declarations: 47 unconditional theorems + 6 headline interface declarations `theorem_A`–`theorem_F`), with zero `sorry` and zero custom Lean `axiom` declarations (standard axioms `propext`, `Classical.choice`, and `Quot.sound` only, verified by `Lean/Audit.lean` and recorded in `Lean/AXIOM-AUDIT.txt`).
 - **[C]** Cited classical published result (zero external modern preprints are used as logical dependencies).

@@ -15,9 +15,9 @@ cad75b03271e9a71ce9652fc3a1a89bdd5fcd7a1234a957f4eeb5a4a5f8ff724  ./Lean/Frobeni
 0ce00c33650fdf7851b4085c000c5f3bb5a18f8f2eeb5aee3bfb5d83aa540d16  ./Lean/lake-manifest.json
 353c8ef274128c8fb23d4794aa3470c5cbb122940f6bfcce2f53e455b9c532db  ./Lean/lakefile.toml
 582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  ./Lean/lean-toolchain
-9a83adeac60ac98cab07c2854da51a86d6ebbbc89a20025493b58a50aef10b03  ./README.md
-f6f6fbfd1a5d8b5f8a11f66e5dbc3dc77ae1397c83b32ae6987c5afc308d90d1  ./papers/effective-bogomolov-and-relative-lehmer/Frobenius-Rank-Bogomolov-Lehmer-and-Relative-Elliptic-Heights.pdf
-2607e2e2d5039a31377061e633aa549ef7331a298d445ca4742e36c5b6c17dca  ./papers/effective-bogomolov-and-relative-lehmer/Frobenius-Rank-Bogomolov-Lehmer-and-Relative-Elliptic-Heights.tex
-b96d60aab24f40e5abe8a5733aa515ec260eb873ac1dafd34779eca7438e7bd5  ./papers/effective-bogomolov-and-relative-lehmer/PROOF-AUDIT.md
+8c77b1255a6eaf8d5e34384205bf43e5970ef3740c95339d2c0877ed0c092ec5  ./README.md
+38f261054b2bbea52e50497aa2a534df677b4db7c255aee015c91c2db7f1703b  ./papers/effective-bogomolov-and-relative-lehmer/Frobenius-Rank-Bogomolov-Lehmer-and-Relative-Elliptic-Heights.pdf
+9748eec46137ea4f36d0094fb70461c8aa581c34c25130e16eb12a3ecec04923  ./papers/effective-bogomolov-and-relative-lehmer/Frobenius-Rank-Bogomolov-Lehmer-and-Relative-Elliptic-Heights.tex
+b2c310d633783c63322c227e0d3e6b1791d67721fe6a58dd1de03b32ed587a9e  ./papers/effective-bogomolov-and-relative-lehmer/PROOF-AUDIT.md
 75568333ce6edc9780322548d6e7eee6f7caef346fc4953394a5f36dbfb66101  ./scripts/check_axioms.py
 fa59d038c5de0cf4f880e0fe1072cb140a460b9b1450bf5cd28368491902acba  ./scripts/verify.sh

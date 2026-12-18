@@ -1,10 +1,10 @@
 # Frobenius Rank, Effective Bogomolov, Obstruction-Index Lehmer, and Relative Elliptic Heights
 
-A 69-page paper and companion Lean 4.36.0 + Mathlib v4.36.0 library on small points of abelian varieties and of dynamical systems. It proves an effective Bogomolov bound for transverse subvarieties of every abelian variety with no hypothesis on ordinary or supersingular primes, abelian Lehmer bounds up to $\varepsilon$ in the exponent from infinitely many supersingular places, and relative Lehmer bounds over torsion fields $F = K(A_{\mathrm{tors}})C$, including the full one-place bound $\widehat{h}(x) \gg_\varepsilon [F(x):F]^{-1-\varepsilon}$ for non-torsion points of an elliptic curve. Every proof is unconditional and uses only classical published theorems.
+A 70-page paper and companion Lean 4.36.0 + Mathlib v4.36.0 library on small points of abelian varieties and of dynamical systems. It proves an effective Bogomolov bound for transverse subvarieties of every abelian variety with no hypothesis on ordinary or supersingular primes, abelian Lehmer bounds up to $\varepsilon$ in the exponent from infinitely many supersingular places, and relative Lehmer bounds over torsion fields $F = K(A_{\mathrm{tors}})C$, including the full one-place bound $\widehat{h}(x) \gg_\varepsilon [F(x):F]^{-1-\varepsilon}$ for non-torsion points of an elliptic curve. Every proof is unconditional and uses only classical published theorems.
 
 Nick Etz and Jason Gray. Assisted by OpenAI Astra and Anthropic Claude.
 
-[Read the paper (PDF, 69 pp.)](papers/effective-bogomolov-and-relative-lehmer/Frobenius-Rank-Bogomolov-Lehmer-and-Relative-Elliptic-Heights.pdf) · [LaTeX source](papers/effective-bogomolov-and-relative-lehmer/Frobenius-Rank-Bogomolov-Lehmer-and-Relative-Elliptic-Heights.tex) · [Proof audit](papers/effective-bogomolov-and-relative-lehmer/PROOF-AUDIT.md) · [Lean 4.36.0 library](Lean/FrobeniusRankBogomolovLehmer.lean) · [Axiom audit](Lean/AXIOM-AUDIT.txt)
+[Read the paper (PDF, 70 pp.)](papers/effective-bogomolov-and-relative-lehmer/Frobenius-Rank-Bogomolov-Lehmer-and-Relative-Elliptic-Heights.pdf) · [LaTeX source](papers/effective-bogomolov-and-relative-lehmer/Frobenius-Rank-Bogomolov-Lehmer-and-Relative-Elliptic-Heights.tex) · [Proof audit](papers/effective-bogomolov-and-relative-lehmer/PROOF-AUDIT.md) · [Lean 4.36.0 library](Lean/FrobeniusRankBogomolovLehmer.lean) · [Axiom audit](Lean/AXIOM-AUDIT.txt)
 
 ## The results
 
@@ -19,7 +19,7 @@ Throughout, $K$ is a number field, $\widehat{h}$ is a Néron–Tate or canonical
 
 ## Prior work
 
-Galateau proved effective Bogomolov bounds of the same shape under the hypothesis that a positive density of primes are ordinary; Theorem B removes that hypothesis. For one elliptic curve, Mello's November 2026 preprints give one-place Lehmer bounds of exponent one; the new cases here are higher dimension and the obstruction-index exponent $1/g$. Xie proved the periodic-point case of dynamical Manin–Mumford for lifts of Frobenius on projective space over $\mathbb{C}_p$. Over torsion fields, Habegger proved the Bogomolov property for $\mathbb{Q}(E_{\mathrm{tors}})$, and Conti and Terracini studied Sen's ramification theorem for big-image Galois representations. All of these are cited in the paper, together with work of Lehmer; Bogomolov; Ullmo; Zhang; David and Hindry; Checcoli, Veneziano, and Viada; Ghioca, Tucker, and Zhang; and Pazuki.
+Galateau proved effective Bogomolov bounds of the same shape under the hypothesis that a positive density of primes are ordinary; Theorem B removes that hypothesis. Dave Goel's preprint [*Effective Bogomolov Conjecture Proved for Every Abelian Variety, up to Logarithms*](https://hexagonmath.org/pdf/2612.03327v1), first posted on 17 December 2026, proves a closely overlapping result: it also removes the ordinary-prime hypothesis, bounds the essential minimum by the inverse of an obstruction index up to logarithms, describes the small-point locus, covers $A \times \mathbb{G}_m^b$, and uses a Frobenius–Verschiebung rank comparison. Our drafts of Theorem B date from 13 December 2026 (see History below). The paper records the overlap in a remark after Theorem B and makes no claim of priority. The overlap concerns Theorem B only. For one elliptic curve, Mello's November 2026 preprints give one-place Lehmer bounds of exponent one; the new cases here are higher dimension and the obstruction-index exponent $1/g$. Xie proved the periodic-point case of dynamical Manin–Mumford for lifts of Frobenius on projective space over $\mathbb{C}_p$. Over torsion fields, Habegger proved the Bogomolov property for $\mathbb{Q}(E_{\mathrm{tors}})$, and Conti and Terracini studied Sen's ramification theorem for big-image Galois representations. All of these are cited in the paper, together with work of Lehmer; Bogomolov; Ullmo; Zhang; David and Hindry; Checcoli, Veneziano, and Viada; Ghioca, Tucker, and Zhang; and Pazuki.
 
 ## Dependencies and formalization status
 
@@ -31,7 +31,7 @@ The Lean 4.36.0 + Mathlib v4.36.0 library (`Lean/FrobeniusRankBogomolovLehmer/`)
 
 The full algebraic-geometric, $p$-adic Hodge-theoretic, crystalline, and Sen-theoretic proofs remain on paper (`[W]`).
 
-See [PROOF-AUDIT.md](papers/effective-bogomolov-and-relative-lehmer/PROOF-AUDIT.md) for the full claim-by-claim status across all 69 pages.
+See [PROOF-AUDIT.md](papers/effective-bogomolov-and-relative-lehmer/PROOF-AUDIT.md) for the full claim-by-claim status across all 70 pages.
 
 ## History
 
@@ -53,7 +53,7 @@ Inside the monorepo with the shared Mathlib cache:
 bash scripts/verify.sh --shared-packages ../../tools/lean/.lake/packages
 ```
 
-Rebuild the 69-page PDF (three passes):
+Rebuild the 70-page PDF (three passes):
 
 ```sh
 cd papers/effective-bogomolov-and-relative-lehmer
