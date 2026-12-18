@@ -1,0 +1,7 @@
+3131783d82f971e1a661deab7c0888410a6cdf225968b5a0989816e70a1878c6  ./.gitattributes
+fa75dbed7547bcf07a36fcd63bea43b4ae760245b2d76faff4dff589da3e013f  ./.gitignore
+7f615d77ab76862d29424bcf4a6df66dd4f551a346ef6c3a9f6bf240ab1a8698  ./CITATION.cff
+bb7d48e18913bed2135b322c23d8a012304ff4dbfb4e268cb1e141bb3710fe48  ./LICENSE
+8405eb19c53dca506dae692d055a2c4b75207e67571973f7411e4fadbcb0239f  ./README.md
+74b81b7c1dbf351147c1553fd7f4dc5a4bbf36f737b63f7562eb06a769931e6e  ./papers/effective-bogomolov-and-relative-lehmer/Frobenius-Rank-Bogomolov-Lehmer-and-Relative-Elliptic-Heights.pdf
+d7b99891c22df33534b881f7e03e13dd91aed8033fa63567399ae85083b365b8  ./papers/effective-bogomolov-and-relative-lehmer/Frobenius-Rank-Bogomolov-Lehmer-and-Relative-Elliptic-Heights.tex
