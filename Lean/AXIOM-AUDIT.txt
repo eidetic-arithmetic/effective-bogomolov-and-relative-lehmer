@@ -97,6 +97,38 @@
  Classical.choice,
  Quot.sound]
 'FrobeniusRankBogomolovLehmer.low_level_reduction_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.vandermonde_det_ne_zero_of_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusRankBogomolovLehmer.frobenius_prime_power_congruence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusRankBogomolovLehmer.finite_orbit_height_zero_of_scaling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusRankBogomolovLehmer.koszul_alternating_binomial_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusRankBogomolovLehmer.subspace_intersection_codim_le_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusRankBogomolovLehmer.effective_bogomolov_inversion_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusRankBogomolovLehmer.regulator_geometric_mean_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusRankBogomolovLehmer.padic_matrix_commutator_filtration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusRankBogomolovLehmer.extremal_difference_energy_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusRankBogomolovLehmer.polynomial_gauss_content_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.polynomial_gauss_padic_val_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.cocycle_one_map_one' depends on axioms: [propext]
+'FrobeniusRankBogomolovLehmer.cocycle_one_coboundary' depends on axioms: [propext]
+'FrobeniusRankBogomolovLehmer.cocycle_one_pow_of_trivial' depends on axioms: [propext]
 'FrobeniusRankBogomolovLehmer.theorem_A' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FrobeniusRankBogomolovLehmer.theorem_B' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FrobeniusRankBogomolovLehmer.theorem_C' depends on axioms: [propext, Classical.choice, Quot.sound]

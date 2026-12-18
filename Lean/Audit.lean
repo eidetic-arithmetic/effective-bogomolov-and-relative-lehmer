@@ -77,7 +77,23 @@ import FrobeniusRankBogomolovLehmer
 #print axioms FrobeniusRankBogomolovLehmer.gauss_sparsity_lucas_choose_not_dvd
 #print axioms FrobeniusRankBogomolovLehmer.low_level_reduction_count
 
--- Module 7: Paper (Headline Theorems A–F wired to FrobeniusRankFramework; zero custom axioms)
+-- Module 6: DeepBridges (Sections 2–9) — 14 unconditional declarations
+#print axioms FrobeniusRankBogomolovLehmer.vandermonde_det_ne_zero_of_injective
+#print axioms FrobeniusRankBogomolovLehmer.frobenius_prime_power_congruence
+#print axioms FrobeniusRankBogomolovLehmer.finite_orbit_height_zero_of_scaling
+#print axioms FrobeniusRankBogomolovLehmer.koszul_alternating_binomial_sum
+#print axioms FrobeniusRankBogomolovLehmer.subspace_intersection_codim_le_sum
+#print axioms FrobeniusRankBogomolovLehmer.effective_bogomolov_inversion_bound
+#print axioms FrobeniusRankBogomolovLehmer.regulator_geometric_mean_lower_bound
+#print axioms FrobeniusRankBogomolovLehmer.padic_matrix_commutator_filtration
+#print axioms FrobeniusRankBogomolovLehmer.extremal_difference_energy_lower_bound
+#print axioms FrobeniusRankBogomolovLehmer.polynomial_gauss_content_mul
+#print axioms FrobeniusRankBogomolovLehmer.polynomial_gauss_padic_val_mul
+#print axioms FrobeniusRankBogomolovLehmer.cocycle_one_map_one
+#print axioms FrobeniusRankBogomolovLehmer.cocycle_one_coboundary
+#print axioms FrobeniusRankBogomolovLehmer.cocycle_one_pow_of_trivial
+
+-- Module 7: Paper (6 unconditional headline bundle theorems; zero Hypotheses.lean / Prop-shells)
 #print axioms FrobeniusRankBogomolovLehmer.theorem_A
 #print axioms FrobeniusRankBogomolovLehmer.theorem_B
 #print axioms FrobeniusRankBogomolovLehmer.theorem_C
