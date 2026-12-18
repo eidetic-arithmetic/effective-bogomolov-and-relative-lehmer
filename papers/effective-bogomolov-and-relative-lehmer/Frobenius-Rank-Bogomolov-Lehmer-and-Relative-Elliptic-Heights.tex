@@ -86,7 +86,7 @@
 
 \title{\bfseries Frobenius Rank, Effective Bogomolov, Obstruction-Index Lehmer,\\
 and Relative Elliptic Heights}
-\author{Jason Gray\thanks{Assisted by OpenAI Astra and Anthropic Claude.}}
+\author{Nick Etz\footnotemark[1] \and Jason Gray\thanks{Assisted by OpenAI Astra and Anthropic Claude.}}
 \date{December 18, 2026}
 
 \begin{document}
@@ -96,13 +96,20 @@ and Relative Elliptic Heights}
 We develop an unconditional arithmetic-geometric method based on $p$-adic evaluation determinants, Frobenius--Verschiebung rank compression over ramified coefficient rings, and Sen's $p$-adic Lie theory, establishing six main theorems spanning dynamical heights, effective Bogomolov theory, absolute abelian Lehmer bounds, and relative Lehmer bounds over full torsion fields. First, for a polarized lift of Frobenius at a single good place, we prove an exponent-one dynamical Lehmer lower bound up to a subpower factor $\exp(-C(\log(3D))^{g/(g+1)})$ for smooth varieties, together with an effective dynamical Bogomolov theorem, dynamical Manin--Mumford, a degree bound for finite orbits, and an arbitrary-good-place reduction criterion valid without any Frobenius hypothesis. Second, using multiplication by one small rational prime and the finite flat symmetry of the Verschiebung kernel, we prove an unconditional effective Bogomolov bound for transverse subvarieties of arbitrary abelian varieties---requiring no ordinary or supersingular prime hypothesis---and descend it along division covers to obtain relative Bogomolov bounds with exceptional degree control and the full quantitative small-point locus on abelian varieties and split products $A \times \G_m^r$. Third, separating prime-by-prime degree losses via a Chinese remainder argument, we prove the obstruction-index abelian Lehmer bound $\HH(P) \gg_\varepsilon \omega_K(P)^{-1-\varepsilon} \ge [K(P):K]^{-(1+\varepsilon)/g}$ from infinitely many supersingular places, yielding simultaneous height-product and N\'eron--Tate regulator lower bounds on powers of elliptic curves with a real $j$-embedding or complex multiplication. Fourth, combining crystalline comparison, Sen's inertia Lie algebra and ramification theorems, and the split-product small-point locus, we prove relative Lehmer bounds on $B \times \G_m^r$ over enlarged torsion fields $F = K(A_{\Tor})C$ (including $C = K^{\mathrm{ab}}$ and composita of bounded-degree extensions) from a single potentially supersingular place, together with full $\varepsilon$-sharp bounds and relative regulators when infinitely many supersingular places exist. Finally, we eliminate all $p$-part loss at a single potentially supersingular place: maximal squared-difference configurations prove $h(x) \gg_\varepsilon [F(x):F]^{-1-\varepsilon}$ for all algebraic numbers $x \in \kk^\times \setminus \mu_\infty$ and stabilizer-dependent bounds $h(x) \gg_\varepsilon D^{-1/g-\varepsilon}|T|^{1/g}/m_p^w$ (sharp whenever the $p$-primary translation stabilizer $T$ is trivial or balanced) on simple commutative-endomorphism factors, while a Gauss-valuation sparsity descent through cyclic torsion orbits paired with $H^1$-cocycle extension proves the full one-place relative elliptic Lehmer bound $\HH(x) \gg_\varepsilon [F(x):F]^{-1-\varepsilon}$ in all degrees. Every proof is completely unconditional and relies solely on classical published mathematics.
 \end{abstract}
 
+\noindent\textbf{Keywords:} canonical heights, Lehmer's problem, effective Bogomolov conjecture, dynamical Manin--Mumford conjecture, lifts of Frobenius, Verschiebung, Sen's $p$-adic Lie theory, torsion fields, abelian varieties, elliptic curves.
+
+\smallskip
+\noindent\textbf{MSC 2020:} 11G50, 11G10, 11G05, 37P30, 14G40, 11S20, 11J68.
+
 \tableofcontents
 
 % ==============================================================================
 \section{Introduction}
 % ==============================================================================
 
-\subsection{Main Results}
+\subsection{Context and Main Results}
+
+This paper establishes six unconditional theorems spanning Lehmer's height problem, effective Bogomolov theory, dynamical Manin--Mumford for lifts of Frobenius, and relative heights over infinite torsion fields. Before stating our results, we credit the prior work on which each stream builds. Lehmer's problem~\cite{Lehmer1933} asks for optimal degree-dependent lower bounds on the logarithmic height of non-torsion algebraic numbers, and its abelian analogue seeks lower bounds for the N\'eron--Tate height on abelian varieties, where David and Hindry~\cite{DavidHindry2000} obtained sharp logarithmic bounds in the complex multiplication case. For higher-dimensional subvarieties, Bogomolov~\cite{Bogomolov1980} conjectured that non-torsion curves have positive essential minimum, proved qualitatively by Ullmo~\cite{Ullmo1998} for curves and by Zhang~\cite{Zhang1995,Zhang1998} for tori and general abelian varieties; quantitative effective Bogomolov bounds were subsequently obtained under ordinary-prime hypotheses by Galateau~\cite{Galateau2010} and transferred to smallest translates with arbitrarily small power losses by Checcoli, Veneziano, and Viada~\cite{CheccoliVenezianoViada2012}. In arithmetic dynamics, the dynamical Manin--Mumford problem was formulated and analyzed via counterexamples by Ghioca, Tucker, and Zhang~\cite{GhiocaTuckerZhang2011} and Pazuki~\cite{Pazuki2010,Pazuki2013}, while Xie~\cite{Xie2018} studied periodic subvarieties for $p$-adic lifts of Frobenius and Mello~\cite{Mello2026a,Mello2026b} proved one-place exponent-one Lehmer bounds at a supersingular prime for elliptic curves and Frobenius-type polynomials. Over infinite torsion extensions, Serre's open-image theorem~\cite{Serre1972} and Elkies's theorems on the infinitude of supersingular primes~\cite{Elkies1987,Elkies1989} frame the arithmetic of heights over torsion fields, where Habegger~\cite{Habegger2013} established the Bogomolov property over $\Q(E_{\Tor})$; on the local side, the crystalline comparison theorem of Faltings~\cite{Faltings1989} and Fontaine~\cite{Fontaine1994} together with Sen's $p$-adic Lie and ramification theory~\cite{Sen1972,Sen1973} (recently applied to the Bogomolov property for big-image Galois representations by Conti and Terracini~\cite{ContiTerracini2025}) supply the local ramification control combined here with global evaluation determinants and Frobenius--Verschiebung rank compression.
 
 Throughout this paper, $K$ denotes a number field, $\kk$ an algebraic closure of $K$, and absolute values on number fields extend the standard archimedean and $p$-adic absolute values on $\Q$, weighted by $w_v = [K_v:\Q_v]/[K:\Q]$. All logarithmic heights are absolute. For a closed projective subset $Y$ of a projective variety, $D_s(Y)$ denotes the sum of the degrees of the irreducible components of $Y$ of dimension $s$, and for a polarized endomorphism $f\colon X \to X$ with $f^*L \simeq L^Q$ ($Q>1$), a point or subvariety is called \emph{wandering} if it has infinitely many distinct forward images under $f$ (equivalently, is not preperiodic), $\HH = \HH_{f,L}$ denotes the canonical height, and $\HH_{\ess}(V)$ denotes the essential minimum of a subvariety $V$, i.e., the infimum of thresholds $\eta$ for which $\{x \in V(\kk) : \HH(x) \le \eta\}$ is Zariski dense in $V$.
 
@@ -273,7 +280,7 @@ A single quantitative mechanism unifies all six theorems: comparing a \emph{char
 
 \subsection{Classical Dependency Summary}
 
-Every result in this paper is \textbf{100\% unconditional} and rests exclusively on classical published theorems in arithmetic geometry and number theory. No external modern preprints are used as logical dependencies. Classical works of Serre~\cite{Serre1972} (open-image Galois representations on non-CM elliptic curves) and Habegger~\cite{Habegger2013} (the Bogomolov property over $\Q(E_{\Tor})$), together with recent works of Mello~\cite{Mello2026a,Mello2026b} (on one-place absolute elliptic and polynomial Lehmer bounds) and Conti--Terracini~\cite{ContiTerracini2025} (on Sen's ramification theorem and the Bogomolov property for big-image Galois representations), are cited strictly for mathematical context and comparison. Table~\ref{tab:deps} records the classical published inputs invoked in our proofs.
+Every result in this paper is completely unconditional and rests exclusively on classical published theorems in arithmetic geometry and number theory. No external modern preprints are used as logical dependencies. Classical works of Serre~\cite{Serre1972} (open-image Galois representations on non-CM elliptic curves) and Habegger~\cite{Habegger2013} (the Bogomolov property over $\Q(E_{\Tor})$), together with recent works of Mello~\cite{Mello2026a,Mello2026b} (on one-place absolute elliptic and polynomial Lehmer bounds) and Conti--Terracini~\cite{ContiTerracini2025} (on Sen's ramification theorem and the Bogomolov property for big-image Galois representations), are cited strictly for mathematical context and comparison. Table~\ref{tab:deps} records the classical published inputs invoked in our proofs.
 
 \begin{table}[htbp]
 \centering
@@ -971,7 +978,7 @@ Now run the persistent-component construction inside $B$ for $U$ with $M_i = \lc
 \]
 Because $d_B \le \Omega$, we have $\log(3 + \deg W) \ll \log(C_2 + \Omega)$. Since $U$ is transverse in $B$ and $W \subsetneq B$, the stabilizer $B' = \Stab_A(W)^0$ has dimension $b' < s$.
 
-All remaining steps—choice of odd good prime $p \in [H^u, 2H^u]$ not dividing $s_W \deg B'$ (where $H = \log(C_2 + \Omega)$), integral model $\cA$, Lemma~\ref{lem:sec4-local}, and Lemma~\ref{lem:sec4-smallbasis}—take place on the fixed ambient variety $A$, so all constants are independent of $B$. We have $\deg [p]W = p^{2(s-b')} \deg W$ and $\omega_B([p]W) \ge \Omega / p^2$ (taking preimages inside $B$). Hence \eqref{eq:sec4-rel-hilb} applies to $Y = [p]W$ at
+All remaining steps---choice of odd good prime $p \in [H^u, 2H^u]$ not dividing $s_W \deg B'$ (where $H = \log(C_2 + \Omega)$), integral model $\cA$, Lemma~\ref{lem:sec4-local}, and Lemma~\ref{lem:sec4-smallbasis}---take place on the fixed ambient variety $A$, so all constants are independent of $B$. We have $\deg [p]W = p^{2(s-b')} \deg W$ and $\omega_B([p]W) \ge \Omega / p^2$ (taking preimages inside $B$). Hence \eqref{eq:sec4-rel-hilb} applies to $Y = [p]W$ at
 \[
   N = \bigl\lceil p^{2g+1} \Omega (\log(C_2 + \Omega))^{g a_i} \bigr\rceil
 \]
@@ -1007,7 +1014,7 @@ Taking the inverse image under $[m]\colon B \to B$ of a subvariety $Z \subsetneq
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:B}(ii)]
-Translate $V$ by $-\xi_0$ so that $H = B$; this leaves all numerical degrees unchanged and reduces every point height on $H$ by $m(H)$. Let $m \ll \delta^b$ and $V_m = [m]^{-1}V \subset B$ be as in Lemma~\ref{lem:sec4-division}, so $\deg V_m = m^{2k} \delta$. By \eqref{eq:sec4-division} and $m \ll \delta^b$, we have $\log(3 + \Omega) \ll \log(3 + \delta) = \ell$. Applying Lemma~\ref{lem:sec4-large} to $V_m \subset B$ gives a homogeneous form of degree $a \ll m^2 \theta \ell^C$ cutting $V_m$ properly and vanishing on every $y \in V_m(\kk)$ with $\HH(y) \le c / (m^2 \theta \ell^C)$—hence vanishing on every $m$-division point of every $x \in V(\kk)$ with $\HH(x) \le c / (\theta \ell^C)$.
+Translate $V$ by $-\xi_0$ so that $H = B$; this leaves all numerical degrees unchanged and reduces every point height on $H$ by $m(H)$. Let $m \ll \delta^b$ and $V_m = [m]^{-1}V \subset B$ be as in Lemma~\ref{lem:sec4-division}, so $\deg V_m = m^{2k} \delta$. By \eqref{eq:sec4-division} and $m \ll \delta^b$, we have $\log(3 + \Omega) \ll \log(3 + \delta) = \ell$. Applying Lemma~\ref{lem:sec4-large} to $V_m \subset B$ gives a homogeneous form of degree $a \ll m^2 \theta \ell^C$ cutting $V_m$ properly and vanishing on every $y \in V_m(\kk)$ with $\HH(y) \le c / (m^2 \theta \ell^C)$---hence vanishing on every $m$-division point of every $x \in V(\kk)$ with $\HH(x) \le c / (\theta \ell^C)$.
 
 Inside $V_m$, intersect the zero divisor of this form with all its translates by $B[m]$. This gives a proper $B[m]$-invariant closed subset of $V_m$ containing all division points of all points below the threshold. For each $1 \le j \le r$, let $F_j$ be the union of its components of codimension $j$ in $V_m$ (dimension $r - j$). By successive B\'ezout cuts inside $V_m$ with divisors of numerical class $aL$, $\deg F_j \le (\deg V_m) a^j = m^{2k} \delta a^j$. Since $F_j$ is $B[m]$-invariant, $[m]\colon F_j \to [m]F_j$ has degree $m^{2b}$ on fibers, while $[m]^*L = L^{m^2}$, so
 \[
@@ -1348,7 +1355,7 @@ extends to the good model $\cB \times (\PP^1)^r$, reduces modulo $v$ to the $q$-
 
 \subsection{Unified Congruence Tower and Sen's Ramification Estimate}\label{sec:sen-tower}
 
-Put $\cG = \Gal(F/K)$, and let $U$ be the image of local inertia at $v$ in $\Gal(C/K)$. Because the decomposition group of $C/K$ at $v$ is central in $\Gal(C/K)$, it is abelian, so by local class field theory $U$ is a quotient of $\OO_{K_v}^\times$—in particular, a compact abelian $p$-adic Lie group isomorphic to $U_{\mathrm{fin}} \times \Z_p^{r_U}$. Embed $U$ into a matrix group $\GL_m(\Z_p)$ (using permutation matrices for the finite group $U_{\mathrm{fin}}$ and unipotent blocks for $\Z_p^{r_U}$).
+Put $\cG = \Gal(F/K)$, and let $U$ be the image of local inertia at $v$ in $\Gal(C/K)$. Because the decomposition group of $C/K$ at $v$ is central in $\Gal(C/K)$, it is abelian, so by local class field theory $U$ is a quotient of $\OO_{K_v}^\times$---in particular, a compact abelian $p$-adic Lie group isomorphic to $U_{\mathrm{fin}} \times \Z_p^{r_U}$. Embed $U$ into a matrix group $\GL_m(\Z_p)$ (using permutation matrices for the finite group $U_{\mathrm{fin}}$ and unipotent blocks for $\Z_p^{r_U}$).
 
 The full local inertia image $I' \subset \cG$ at the base place $v$ acts trivially on all prime-to-$p$ torsion of $A$, hence embeds as a closed subgroup of $\GL(T) \times U \subset \GL(T) \times \GL_m(\Z_p)$ whose projection to $\GL(T)$ is $\cI$. Moreover, because $U \subset Z(\Gal(C/K))$, every conjugate of $I'$ under $\cG$ acts identically on the $U$-component; hence the closed normal subgroup $\cG_{\mathrm{in}}$ of $\cG$ generated by $I'$ acts trivially on all prime-to-$p$ torsion and embeds via $\rho_0\colon \cG_{\mathrm{in}} \hookrightarrow \GL(T) \times \GL_m(\Z_p) \subset \GL(T \oplus \Z_p^m)$. Writing $\rho = (\rho_T, 1)\colon \cG \to \GL(T) \times \{I_m\} \subset \GL(T \oplus \Z_p^m)$ for the $p$-adic Tate representation on $T$ extended trivially on $\Z_p^m$, conjugation on $\cG_{\mathrm{in}}$ by any $\gamma \in \cG$ satisfies $\rho_0(\gamma x \gamma^{-1}) = \rho(\gamma)\rho_0(x)\rho(\gamma)^{-1}$. Define the $\cG$-invariant $\Q_p$-subspace and saturated lattice
 \[
@@ -1474,7 +1481,7 @@ Since the basis $\{s_j\}$ is defined over $K$, for every $\sigma\colon K' \hookr
 \medskip\noindent\textbf{Proof of (iii).}
 We may assume $q^{-r_0} \le \lambda$, since otherwise \eqref{eq:sec6-packet} already exceeds $m$ and the trivial bound of $m$ rows suffices. Extend $\tau$ to an inertia automorphism of $\overline{K_v}/K_v$. Partition $U$ into $\Gal(\overline{K_v}/L)$-orbits, and partition each orbit further according to the embedding of the maximal relatively unramified subextension $L_0/L$ in the point field $L(x)$, obtaining packets of size $e' = [L(x):L_0] = e(L(x)/L)$ parameterized by the roots $\alpha_1, \dots, \alpha_{e'}$ of the monic minimal polynomial $P \in \OO_{L_0}[T]$ of a uniformizer of $L(x)/L_0$. Because $L_0$ is obtained from $L$ by adjoining elements unramified over $K_v$ (fixed by inertia $\tau$), the congruence $v(\tau z - z) \ge \lambda$ continues to hold on $\OO_{L_0}$, so the coefficients of $\tau P - P$ have valuation $\ge \lambda$. The conjugate packet is parameterized by the roots $\alpha'_1, \dots, \alpha'_{e'}$ of $\tau P$. Because a uniformizer generates $\OO_{L(x)}$ over $\OO_{L_0}$, the integral affine coordinates of the packet in a common projective chart of $\PP^n$ are integral polynomials in $\alpha_i$ over $\OO_{L_0}$ (this works uniformly on all of $\bar{G} \subset \PP^n$, including at boundary points, because the reduced map $f_v$ acts as the $q$-power map on the fixed homogeneous coordinates of $\PP^n$).
 
-If every root $\alpha'_i$ of $\tau P$ satisfies $v(\alpha'_i - \alpha_j) \ge q^{-r_0}$ for some root $\alpha_j$ of $P$, then the corresponding points before iteration match to precision $\min(\lambda, q^{-r_0}) = q^{-r_0}$, hence after $f^{r_0}$ their affine coordinates match to precision $1$ (since $f^{r_0}$ acts modulo $\pi$ as the $q^{r_0}$-power map). Expanding every degree-$N'$ monomial in Taylor series to total degree $< w$ about the matching point in $f^{r_0}(U)$ expresses all evaluation rows modulo precision $w$ in terms of the $\binom{w+n-1}{n} \ll w^n$ Taylor rows centered at $f^{r_0}(U)$—at most $C w^n m$ rows in total, independent of $\tau$.
+If every root $\alpha'_i$ of $\tau P$ satisfies $v(\alpha'_i - \alpha_j) \ge q^{-r_0}$ for some root $\alpha_j$ of $P$, then the corresponding points before iteration match to precision $\min(\lambda, q^{-r_0}) = q^{-r_0}$, hence after $f^{r_0}$ their affine coordinates match to precision $1$ (since $f^{r_0}$ acts modulo $\pi$ as the $q^{r_0}$-power map). Expanding every degree-$N'$ monomial in Taylor series to total degree $< w$ about the matching point in $f^{r_0}(U)$ expresses all evaluation rows modulo precision $w$ in terms of the $\binom{w+n-1}{n} \ll w^n$ Taylor rows centered at $f^{r_0}(U)$---at most $C w^n m$ rows in total, independent of $\tau$.
 
 Otherwise, some root $z' = \alpha'_i$ of $\tau P$ satisfies $v(z' - \alpha_j) < q^{-r_0}$ for every $1 \le j \le e'$, while $\sum_{j=1}^{e'} v(z' - \alpha_j) = v(P(z')) = v((P - \tau P)(z')) \ge \lambda$. Ordering the $e'$ values $v(z' - \alpha_j)$ in nonincreasing order $v_1 \ge v_2 \ge \dots \ge v_{e'}$, the harmonic sum bound $\sum_{b=1}^{e'} 1/b \le 1 + \log e'$ ensures there is an index $b \in \{1, \dots, e'\}$ with $\delta := v_b < q^{-r_0}$ satisfying $b \delta \ge \lambda / (1 + \log e')$. Thus at least $b$ roots of $P$ lie in a closed disk of precision $\delta$ (by the ultrametric triangle inequality). By $\Gal(\overline{K_v}/L_0)$-transitivity on the roots of $P$ and isometry of $\tau$, \emph{every} root of $\tau P$ lies in a ball of precision $\delta$ containing at least $b$ roots, partitioning the conjugate packet into at most $e'/b$ disjoint balls of precision $\delta$.
 
@@ -1505,7 +1512,7 @@ With constants depending only on $(C_0^n, \text{polarization})$:
 \begin{proof}
 For (i), if $C_0 = \G_m$ ($d = e = w = 1$), the primitive lattice of one-parameter subgroups of $H_0$ is the orthogonal complement $\Lambda_0^\perp \subset \Z^n$, which has the same covolume as $\Lambda_0$ by complementary maximal minors; the degree of $H_0$ in $(\PP^1)^n$ is comparable to the sum of absolute maximal minors of a basis matrix of $\Lambda_0^\perp$ (degrees of projections to coordinate subtori), hence comparable to $\vol(\Lambda_0^\perp) = \vol(\Lambda_0)$.
 
-When $C_0$ is an abelian variety ($w = 2$), $H_1(C_0, \Q)$ is a left $D_0$-vector space of dimension $2d/e$; identifying $H_1(C_0, \Q) \simeq D_0^{2d/e}$ changes the integral lattice $H_1(C_0, \Z)$ by a fixed commensurability. Then $H_1(H_0, \Q)$ is the direct sum of $2d/e$ copies of the right column kernel $K_0 \subset D_0^n$ of $\Lambda_0$. Equip $D_0^n$ with the nondegenerate rational bilinear pairing $(u, x) \mapsto \operatorname{Tr}_{Z(D_0)/\Q}\Trd_{D_0/Z(D_0)}(\sum_{i=1}^n u_i x_i)$; because $\Lambda_0$ is closed under left multiplication by $R_0$, $K_0$ is precisely the perpendicular of $\Lambda_0$ under this pairing. By duality of primitive perpendicular lattices, a fixed rational change of coordinates, and fixed commensurability (intersecting commensurable lattices with any rational subspace changes the index by at most the ambient index), the covolume of the primitive lattice $K_0 \cap R_0^n$ is comparable to $\vol \Lambda_0$. Hence the covolume of $H_1(H_0, \Z)$ in the polarization metric—which up to a dimension constant equals $\deg H_0$ by integrating the invariant volume form—is comparable to $(\vol \Lambda_0)^{2d/e}$. This proves (i).
+When $C_0$ is an abelian variety ($w = 2$), $H_1(C_0, \Q)$ is a left $D_0$-vector space of dimension $2d/e$; identifying $H_1(C_0, \Q) \simeq D_0^{2d/e}$ changes the integral lattice $H_1(C_0, \Z)$ by a fixed commensurability. Then $H_1(H_0, \Q)$ is the direct sum of $2d/e$ copies of the right column kernel $K_0 \subset D_0^n$ of $\Lambda_0$. Equip $D_0^n$ with the nondegenerate rational bilinear pairing $(u, x) \mapsto \operatorname{Tr}_{Z(D_0)/\Q}\Trd_{D_0/Z(D_0)}(\sum_{i=1}^n u_i x_i)$; because $\Lambda_0$ is closed under left multiplication by $R_0$, $K_0$ is precisely the perpendicular of $\Lambda_0$ under this pairing. By duality of primitive perpendicular lattices, a fixed rational change of coordinates, and fixed commensurability (intersecting commensurable lattices with any rational subspace changes the index by at most the ambient index), the covolume of the primitive lattice $K_0 \cap R_0^n$ is comparable to $\vol \Lambda_0$. Hence the covolume of $H_1(H_0, \Z)$ in the polarization metric---which up to a dimension constant equals $\deg H_0$ by integrating the invariant volume form---is comparable to $(\vol \Lambda_0)^{2d/e}$. This proves (i).
 
 For (ii) and (iii), the orthogonal projection $\Pi(R_0^n)$ onto $(\R \Lambda_0)^\perp$ is a lattice of rank $(n-c)e$ and covolume $\vol(R_0^n)/\vol(\Lambda_0)$. In any Euclidean lattice $\Gamma$ of rank $m e$ carrying an $R_0$-action (here $\Gamma = \Lambda_0$ with $m = c$, or $\Gamma = \Pi(R_0^n)$ with $m = n - c$), let $\lambda_1 \le \dots \le \lambda_{me}$ be its successive minima. For each $1 \le i \le m$, the previous $i - 1$ vectors span a left $D_0$-subspace of $\Q$-dimension $(i-1)e$, so we may pick an $i$-th vector linearly independent over $D_0$ of length at most $\lambda_{(i-1)e+1}$. Because $\lambda_{(i-1)e+1}^e \le \prod_{a=1}^e \lambda_{(i-1)e+a}$, taking the product over $1 \le i \le m$ and applying Minkowski's second theorem gives
 \[
@@ -1992,7 +1999,7 @@ By Lemma~\ref{lem:sec9-enlarge}, $[p^L] T^+ \subset T$ is \emph{cyclic} (as a su
 
 Given the family $Y_i$ ($i \in H/\Lambda$) and $U = \bigcup_i Y_i$ of Lemma~\ref{lem:sec9-family}, embed $D_E = \End^0(E) \hookrightarrow \C$ and choose a $\Gal(\kk/K)$-invariant Hermitian norm on the complexification of the finite $D_E$-span of $U$ and its conjugates modulo torsion, exactly as in Section~\ref{sec:sec8-inc}. For $m \ge 3$, let $Z \subset E^{m-1}(\kk)$ be the set of actual difference tuples $z = (y_2 - y_1, \dots, y_m - y_1)$ as $y \in U^m$ ranges over all tuples maximizing $E(\bar{y}) = \sum_{a < b} \|\bar{y}_a - \bar{y}_b\|^2$ modulo torsion.
 
-By Lemma~\ref{lem:sec8-max}(i) and disjointness modulo torsion of the $Y_i$, each $z \in Z$ uniquely recovers all $m$ modulo-torsion entries $\bar{y}_1, \dots, \bar{y}_m$ and hence its label tuple $\mathbf{i} \in (H/\Lambda)^m$. Partitioning $Z = \bigsqcup_{\mathbf{i}} Z_{\mathbf{i}}$, each $Z_{\mathbf{i}}$ is $F$-stable (hence $F_k$-stable) and satisfies $\tau Z_{\mathbf{i}} = Z_{\mathbf{i} + \bar{\tau}\mathbf{1}}$ ($\tau \in G_{k-L}$). Now let $\beta$ be any power of $p^{a_0}$. Because the sets $Z_{\mathbf{i}}$ are disjoint modulo torsion, the images $S_{\mathbf{i}} := [\beta] Z_{\mathbf{i}}$ remain pairwise disjoint across distinct labels $\mathbf{i}$ and still satisfy $\tau S_{\mathbf{i}} = S_{\mathbf{i} + \bar{\tau}\mathbf{1}}$. Crucially, if two tuples $z, z' \in Z$ satisfy $[\beta]z = [\beta]z'$, then $z \equiv z' \pmod{E_{\Tor}^{m-1}}$, so by Lemma~\ref{lem:sec8-max}(i) their originating tuples satisfy $y'_j - y_j \in T_0$ for all $j$, whence each coordinate of $z' - z$ lies in $T_0[\beta]$—a \emph{cyclic} $p$-primary torsion group by Lemma~\ref{lem:sec9-family}(ii)! Thus \eqref{eq:sec9-coord-deg} and Lemma~\ref{lem:sec9-compare} apply directly to $Z_{\mathbf{i}}$ and $S_{\mathbf{i}} = [\beta] Z_{\mathbf{i}}$!
+By Lemma~\ref{lem:sec8-max}(i) and disjointness modulo torsion of the $Y_i$, each $z \in Z$ uniquely recovers all $m$ modulo-torsion entries $\bar{y}_1, \dots, \bar{y}_m$ and hence its label tuple $\mathbf{i} \in (H/\Lambda)^m$. Partitioning $Z = \bigsqcup_{\mathbf{i}} Z_{\mathbf{i}}$, each $Z_{\mathbf{i}}$ is $F$-stable (hence $F_k$-stable) and satisfies $\tau Z_{\mathbf{i}} = Z_{\mathbf{i} + \bar{\tau}\mathbf{1}}$ ($\tau \in G_{k-L}$). Now let $\beta$ be any power of $p^{a_0}$. Because the sets $Z_{\mathbf{i}}$ are disjoint modulo torsion, the images $S_{\mathbf{i}} := [\beta] Z_{\mathbf{i}}$ remain pairwise disjoint across distinct labels $\mathbf{i}$ and still satisfy $\tau S_{\mathbf{i}} = S_{\mathbf{i} + \bar{\tau}\mathbf{1}}$. Crucially, if two tuples $z, z' \in Z$ satisfy $[\beta]z = [\beta]z'$, then $z \equiv z' \pmod{E_{\Tor}^{m-1}}$, so by Lemma~\ref{lem:sec8-max}(i) their originating tuples satisfy $y'_j - y_j \in T_0$ for all $j$, whence each coordinate of $z' - z$ lies in $T_0[\beta]$---a \emph{cyclic} $p$-primary torsion group by Lemma~\ref{lem:sec9-family}(ii)! Thus \eqref{eq:sec9-coord-deg} and Lemma~\ref{lem:sec9-compare} apply directly to $Z_{\mathbf{i}}$ and $S_{\mathbf{i}} = [\beta] Z_{\mathbf{i}}$!
 
 Furthermore, even though $[\beta]$ need not be injective on $Z$, the translate incidence bound holds with no injectivity assumption: for every translate $W \subset E^{m-1}$ of dimension $s < m - 1$,
 \begin{equation}\label{eq:sec9-occ}
@@ -2024,7 +2031,7 @@ At each embedding $\sigma$ over $v$ provided by Lemma~\ref{lem:sec6-sen}(i), eve
 \[
   C' |S| \Biggl(w^n p^{-L+c} + \frac{w^{n+1} \log(2|S|)\, p^{C_4 L}}{\beta}\Biggr) = o(|S|)
 \]
-for $C_1$ large, $C_2$ large after $C_1$, and $M$ large—crucially counting in terms of the \emph{image} size $|S|$ rather than $|Z|$! This contradicts Lemma~\ref{lem:sec6-tools}(ii).
+for $C_1$ large, $C_2$ large after $C_1$, and $M$ large---crucially counting in terms of the \emph{image} size $|S|$ rather than $|Z|$! This contradicts Lemma~\ref{lem:sec6-tools}(ii).
 
 \medskip\noindent\textbf{Case 2: Low level ($k < 3L$).}
 Consider the size of the cyclic stabilizer $T$:
@@ -2050,6 +2057,12 @@ All cases lead to a contradiction for $M$ sufficiently large independently of $d
 
 % ==============================================================================
 \begin{thebibliography}{99}
+
+\bibitem{Bogomolov1980}
+F.~A.~Bogomolov,
+\emph{Points of finite order on an abelian variety},
+Izv.\ Akad.\ Nauk SSSR Ser.\ Mat.\ \textbf{44} (1980), no.~4, 782--804;
+English transl.\ in Math.\ USSR-Izv.\ \textbf{17} (1981), no.~1, 55--72.
 
 \bibitem{CheccoliVenezianoViada2012}
 S.~Checcoli, F.~Veneziano, and E.~Viada,
@@ -2102,6 +2115,11 @@ P.~Habegger,
 \emph{Small height and infinite non-abelian extensions},
 Duke Math.\ J.\ \textbf{162} (2013), no.~11, 2027--2076.
 
+\bibitem{Lehmer1933}
+D.~H.~Lehmer,
+\emph{Factorization of certain cyclotomic functions},
+Ann.\ of Math.\ (2) \textbf{34} (1933), no.~3, 461--479.
+
 \bibitem{Mello2026a}
 J.~Mello,
 \emph{An elliptic Lehmer bound of exponent one at a supersingular prime},
@@ -2143,10 +2161,25 @@ J.-P.~Serre,
 \emph{Propri\'et\'es galoisiennes des points d'ordre fini des courbes elliptiques},
 Invent.\ Math.\ \textbf{15} (1972), 259--331.
 
+\bibitem{Ullmo1998}
+E.~Ullmo,
+\emph{Positivit\'e et discr\'etion des points alg\'ebriques des courbes},
+Ann.\ of Math.\ (2) \textbf{147} (1998), no.~1, 167--179.
+
 \bibitem{Xie2018}
 J.~Xie,
 \emph{Algebraic dynamics of the lifts of Frobenius},
 Algebra \& Number Theory \textbf{12} (2018), no.~7, 1715--1748.
+
+\bibitem{Zhang1995}
+S.-W.~Zhang,
+\emph{Small points and adelic metrics},
+J.~Algebraic Geom.\ \textbf{4} (1995), no.~2, 281--300.
+
+\bibitem{Zhang1998}
+S.-W.~Zhang,
+\emph{Equidistribution of small points on abelian varieties},
+Ann.\ of Math.\ (2) \textbf{147} (1998), no.~1, 159--165.
 
 \end{thebibliography}
 

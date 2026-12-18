@@ -3,6 +3,8 @@ message: "If you use these results, please cite the paper."
 title: "Frobenius Rank, Effective Bogomolov, Obstruction-Index Lehmer, and Relative Elliptic Heights"
 type: software
 authors:
+  - family-names: Etz
+    given-names: Nick
   - family-names: Gray
     given-names: Jason
 version: "0.1"
@@ -10,6 +12,8 @@ preferred-citation:
   type: manuscript
   title: "Frobenius Rank, Effective Bogomolov, Obstruction-Index Lehmer, and Relative Elliptic Heights"
   authors:
+    - family-names: Etz
+      given-names: Nick
     - family-names: Gray
       given-names: Jason
   year: 2026

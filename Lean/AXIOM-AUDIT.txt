@@ -1,0 +1,71 @@
+'FrobeniusRankBogomolovLehmer.hilbert_upper_sum_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.choose_sub_add_le_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.monomial_floor_division_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.ideal_power_floor_division_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusRankBogomolovLehmer.ideal_power_scaled_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.sparse_packet_ceil_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.precisionStep_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.precision_contraction_reach_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusRankBogomolovLehmer.precision_contraction_iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.frobenius_subpower_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.harmonic_cluster_pigeonhole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.harmonic_sum_le_one_add_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.level_selection_two_sided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.bogomolov_frobenius_rank_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.split_product_rank_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.split_product_nef_coeffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.relative_division_degree_descent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusRankBogomolovLehmer.split_product_height_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.crt_prime_pigeonhole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.crt_degree_drop_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.crt_field_index_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.lehmer_product_rearrangement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.infinitely_many_primes_p_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.pairEnergy_eq_half_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.swap_energy_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.extremal_tuple_cone_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.extremal_tuple_cone_inequality_on_set' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusRankBogomolovLehmer.extremal_tuple_difference_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusRankBogomolovLehmer.cone_line_annihilates_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.maximal_incidence_cancel_torsion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusRankBogomolovLehmer.stabilizer_reduction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.gm_cyclic_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.elliptic_elementary_divisor_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusRankBogomolovLehmer.intermediate_field_descent_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.commutator_congruence_identity' depends on axioms: [propext]
+'FrobeniusRankBogomolovLehmer.cayley_hamilton_two_by_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.two_by_two_pow_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.binomial_sum_valuation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.stabilizer_thickening_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusRankBogomolovLehmer.cocycle_extension_annihilator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.cocycle_extension_kills_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.family_stabilizer_well_defined' depends on axioms: [propext, Quot.sound]
+'FrobeniusRankBogomolovLehmer.family_common_shift_law' depends on axioms: [propext, Quot.sound]
+'FrobeniusRankBogomolovLehmer.family_exact_stabilizer' depends on axioms: [propext, Quot.sound]
+'FrobeniusRankBogomolovLehmer.gauss_sparsity_lucas_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.gauss_sparsity_lucas_choose_not_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrobeniusRankBogomolovLehmer.low_level_reduction_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.theorem_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.theorem_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.theorem_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.theorem_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.theorem_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobeniusRankBogomolovLehmer.theorem_F' depends on axioms: [propext, Classical.choice, Quot.sound]

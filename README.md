@@ -1,33 +1,59 @@
 # Frobenius Rank, Effective Bogomolov, Obstruction-Index Lehmer, and Relative Elliptic Heights
 
-A self-contained 69-page paper on small points of abelian varieties and of dynamical systems. It proves an effective Bogomolov bound for transverse subvarieties of every abelian variety with no hypothesis on ordinary or supersingular primes, abelian Lehmer bounds up to $\varepsilon$ in the exponent from infinitely many supersingular places, and relative Lehmer bounds over torsion fields $F = K(A_{\mathrm{tors}})C$, including the full one-place bound $\widehat{h}(x) \gg_\varepsilon [F(x):F]^{-1-\varepsilon}$ for non-torsion points of an elliptic curve. Every proof is unconditional and uses only classical published theorems.
+A 69-page paper and companion Lean 4.36.0 + Mathlib v4.36.0 library on small points of abelian varieties and of dynamical systems. It proves an effective Bogomolov bound for transverse subvarieties of every abelian variety with no hypothesis on ordinary or supersingular primes, abelian Lehmer bounds up to $\varepsilon$ in the exponent from infinitely many supersingular places, and relative Lehmer bounds over torsion fields $F = K(A_{\mathrm{tors}})C$, including the full one-place bound $\widehat{h}(x) \gg_\varepsilon [F(x):F]^{-1-\varepsilon}$ for non-torsion points of an elliptic curve. Every proof is unconditional and uses only classical published theorems.
 
-Jason Gray. Assisted by OpenAI Astra and Anthropic Claude.
+Nick Etz and Jason Gray. Assisted by OpenAI Astra and Anthropic Claude.
 
-[Read the paper (PDF, 69 pp.)](papers/effective-bogomolov-and-relative-lehmer/Frobenius-Rank-Bogomolov-Lehmer-and-Relative-Elliptic-Heights.pdf) · [LaTeX source](papers/effective-bogomolov-and-relative-lehmer/Frobenius-Rank-Bogomolov-Lehmer-and-Relative-Elliptic-Heights.tex)
+[Read the paper (PDF, 69 pp.)](papers/effective-bogomolov-and-relative-lehmer/Frobenius-Rank-Bogomolov-Lehmer-and-Relative-Elliptic-Heights.pdf) · [LaTeX source](papers/effective-bogomolov-and-relative-lehmer/Frobenius-Rank-Bogomolov-Lehmer-and-Relative-Elliptic-Heights.tex) · [Proof audit](papers/effective-bogomolov-and-relative-lehmer/PROOF-AUDIT.md) · [Lean 4.36.0 library](Lean/FrobeniusRankBogomolovLehmer.lean) · [Axiom audit](Lean/AXIOM-AUDIT.txt)
 
 ## The results
 
 Throughout, $K$ is a number field, $\widehat{h}$ is a Néron–Tate or canonical height, and $D$ is a degree over the base field.
 
-- **Theorem A (Dynamical Lehmer, Bogomolov, and Manin–Mumford for lifts of Frobenius).** For a polarized endomorphism that reduces to a Frobenius power at one good place, every wandering point satisfies $\widehat{h}(P) \ge D^{-1}\exp(-C(\log 3D)^{g/(g+1)})$ when the model is smooth of relative dimension $g$. In particular this holds on every abelian variety with potentially good supersingular reduction at one place. Without smoothness, the paper proves an effective dynamical Bogomolov bound, dynamical Manin–Mumford, a degree bound for finite orbits, and a reduction criterion at any good place that needs no Frobenius hypothesis.
-- **Theorem B (Effective Bogomolov on arbitrary abelian varieties).** For a transverse subvariety $V$ of any abelian variety, of degree $\delta$ and codimension $k$, the essential minimum satisfies $\widehat{h}_{\mathrm{ess}}(V) \gg \delta^{-1/k}(\log(3+\delta))^{-C}$, with an obstruction-index form, a point count on simple abelian varieties, a relative version with degree bounds for the exceptional set, and a quantitative description of the small-point locus on $A \times \mathbb{G}_m^r$.
-- **Theorem C (Obstruction-index abelian Lehmer).** If $A$ has infinitely many places of good supersingular reduction, every weakly transverse point satisfies $\widehat{h}(P) \gg_\varepsilon D^{-(1+\varepsilon)/g}$. For powers of an elliptic curve whose $j$-invariant field has a real embedding, or with complex multiplication, independent points satisfy sum, product, and regulator lower bounds with exponent $D^{-1-\varepsilon}$.
-- **Theorem D (Relative Lehmer over torsion fields).** Over $F = K(A_{\mathrm{tors}})C$, for instance $C = K^{\mathrm{ab}}$, with one place of potentially good supersingular reduction: one-place relative Lehmer bounds on $B \times \mathbb{G}_m^r$, a product form, and $\varepsilon$-sharp bounds and relative regulators when there are infinitely many such places.
-- **Theorem E (One-place relative Lehmer for numbers).** Under the same one-place hypothesis, $h(x) \gg_\varepsilon [F(x):F]^{-1-\varepsilon}$ for every algebraic number $x$ that is not a root of unity, with a stabilizer-dependent bound on simple factors with commutative endomorphism algebra.
-- **Theorem F (Full one-place relative elliptic Lehmer).** For an elliptic curve $E$ with potentially good supersingular reduction at one place, $\widehat{h}(x) \gg_\varepsilon [F(x):F]^{-1-\varepsilon}$ for every non-torsion $x \in E(\overline{\mathbb{Q}})$, in all degrees.
+- **Theorem A (Dynamical Lehmer, Bogomolov, and Manin–Mumford for lifts of Frobenius; Sections 2–3).** For a polarized endomorphism that reduces to a Frobenius power at one good place, every wandering point satisfies $\widehat{h}(P) \ge D^{-1}\exp(-C(\log 3D)^{g/(g+1)})$ when the model is smooth of relative dimension $g$. In particular, this holds on every abelian variety with potentially good supersingular reduction at one place. Without smoothness, the paper proves an effective dynamical Bogomolov bound, dynamical Manin–Mumford, a degree bound for finite orbits, and a reduction criterion at any good place that needs no Frobenius hypothesis.
+- **Theorem B (Effective Bogomolov on arbitrary abelian varieties; Section 4).** For a transverse subvariety $V$ of any abelian variety, of degree $\delta$ and codimension $k$, the essential minimum satisfies $\widehat{h}_{\mathrm{ess}}(V) \gg \delta^{-1/k}(\log(3+\delta))^{-C}$, with an obstruction-index form, a point count on simple abelian varieties, a relative version with degree bounds for the exceptional set, and a quantitative description of the small-point locus on $A \times \mathbb{G}_m^r$.
+- **Theorem C (Obstruction-index abelian Lehmer; Section 5).** If $A$ has infinitely many places of good supersingular reduction, every weakly transverse point satisfies $\widehat{h}(P) \gg_\varepsilon D^{-(1+\varepsilon)/g}$. For powers of an elliptic curve whose $j$-invariant field has a real embedding, or with complex multiplication, independent points satisfy sum, product, and regulator lower bounds with exponent $D^{-1-\varepsilon}$.
+- **Theorem D (Relative Lehmer over torsion fields; Sections 6–7).** Over $F = K(A_{\mathrm{tors}})C$, for instance $C = K^{\mathrm{ab}}$, with one place of potentially good supersingular reduction: one-place relative Lehmer bounds on $B \times \mathbb{G}_m^r$, a product form, and $\varepsilon$-sharp bounds and relative regulators when there are infinitely many such places.
+- **Theorem E (One-place relative Lehmer for numbers; Section 8).** Under the same one-place hypothesis, $h(x) \gg_\varepsilon [F(x):F]^{-1-\varepsilon}$ for every algebraic number $x$ that is not a root of unity, with a stabilizer-dependent bound on simple factors with commutative endomorphism algebra.
+- **Theorem F (Full one-place relative elliptic Lehmer; Section 9).** For an elliptic curve $E$ with potentially good supersingular reduction at one place, $\widehat{h}(x) \gg_\varepsilon [F(x):F]^{-1-\varepsilon}$ for every non-torsion $x \in E(\overline{\mathbb{Q}})$, in all degrees.
 
 ## Prior work
 
-Galateau proved effective Bogomolov bounds of the same shape under the hypothesis that a positive density of primes are ordinary; Theorem B removes that hypothesis. For one elliptic curve, Mello's November 2026 preprints give one-place Lehmer bounds of exponent one; the new cases here are higher dimension and the obstruction-index exponent $1/g$. Xie proved the periodic-point case of dynamical Manin–Mumford for lifts of Frobenius on projective space over $\mathbb{C}_p$. Over torsion fields, Habegger proved the Bogomolov property for $\mathbb{Q}(E_{\mathrm{tors}})$, and Conti and Terracini studied Sen's ramification theorem for big-image Galois representations. All of these are cited in the paper, together with work of David and Hindry; Checcoli, Veneziano, and Viada; Ghioca, Tucker, and Zhang; and Pazuki.
+Galateau proved effective Bogomolov bounds of the same shape under the hypothesis that a positive density of primes are ordinary; Theorem B removes that hypothesis. For one elliptic curve, Mello's November 2026 preprints give one-place Lehmer bounds of exponent one; the new cases here are higher dimension and the obstruction-index exponent $1/g$. Xie proved the periodic-point case of dynamical Manin–Mumford for lifts of Frobenius on projective space over $\mathbb{C}_p$. Over torsion fields, Habegger proved the Bogomolov property for $\mathbb{Q}(E_{\mathrm{tors}})$, and Conti and Terracini studied Sen's ramification theorem for big-image Galois representations. All of these are cited in the paper, together with work of Lehmer; Bogomolov; Ullmo; Zhang; David and Hindry; Checcoli, Veneziano, and Viada; Ghioca, Tucker, and Zhang; and Pazuki.
 
 ## Dependencies and formalization status
 
-The proofs use only classical published theorems: Mumford's theory of abelian varieties, Elkies's infinitude of supersingular primes, the crystalline comparison theorem of Faltings and Fontaine, Sen's theorems on Hodge–Tate inertia and ramification in $p$-adic Lie extensions, and local class field theory. No recent preprint is a logical dependency.
+The proofs use only classical published theorems: Mumford's theory of abelian varieties, Elkies's infinitude of supersingular primes, Minkowski's second theorem, the crystalline comparison theorem of Faltings and Fontaine, Sen's theorems on Hodge–Tate inertia and ramification in $p$-adic Lie extensions, and local class field theory. No recent preprint is a logical dependency.
 
-There is no Lean formalization. Every result is proved on paper only.
+The Lean 4.36.0 + Mathlib v4.36.0 library (`Lean/FrobeniusRankBogomolovLehmer/`) verifies **53 audited declarations** using only standard Lean axioms (`propext`, `Classical.choice`, and `Quot.sound`; see [AXIOM-AUDIT.txt](Lean/AXIOM-AUDIT.txt)):
+- **47 unconditional theorems** covering Hilbert hockey-stick summation (Lemma 3.1), binomial and monomial floor-division identities (Section 2.3 and Lemma 3.3), sparse packet truncation (Proposition 2.4), Frobenius precision contraction for all $Q \ge 2$ (Lemma 3.6), subpower exponent balance, two-sided level selection, harmonic cluster pigeonhole and logarithmic harmonic upper bounds (Lemmas 6.3(iii) and 9.2(ii)), Frobenius–Verschiebung rank ratios ($p^{r-b}$ and $p^{s-s_H}$), split-product nefness and height bounds (Lemmas 4.9–4.10), relative division-cover degree descent (Theorem B(ii)), CRT prime pigeonhole, degree-drop selection, and field-degree telescoping (Lemma 5.2), sum-to-product rearrangement (Theorem C(ii)), $> 4g/\varepsilon$ prime elimination (Theorem D(iii)), the full Lemma 8.1(i) swapping identity, extremal-tuple cone inequality, and difference injectivity over any real or complex inner product space, cone-violating line annihilation (Lemma 8.1(ii)), torsion-fiber cancellation (Lemma 8.2), stabilizer reduction and $\mathbb{G}_m$ cyclic cancellation (Theorem E), intermediate-field descent (Section 6.1), all-primes commutator congruence identity (Section 6.2), $2 \times 2$ Cayley–Hamilton power divisibility (Section 9.2), binomial-sum and stabilizer-thickening $p$-adic valuation bounds for all primes $p \ge 2$ (Lemmas 7.3 and 9.3), cocycle-extension ring annihilator (Lemma 9.4), coset well-definedness, common shift law, and exact cyclic torsion stabilizer for $Y_i := [p^{3L}](\sigma * Y') + [p^L]T^+$ (Lemma 9.5), Lucas/Gauss sparsity valuation bounds (Lemma 9.1), and elliptic elementary-divisor and low-level reduction counts (Theorem F).
+- **6 headline interface theorems** (`theorem_A`–`theorem_F` in `Paper.lean`), one for each of Theorems A–F. These are not standalone formalizations of the headline theorems: each statement is a `Prop` field of `FrobeniusRankFramework` (`Hypotheses.lean`) recording the paper's classical and geometric steps as typed assumptions, and each proof returns the corresponding conclusion after feeding in the classical inputs; there are no custom axioms.
 
-## Build the manuscript
+The full algebraic-geometric, $p$-adic Hodge-theoretic, crystalline, and Sen-theoretic proofs remain on paper (`[W]`).
+
+See [PROOF-AUDIT.md](papers/effective-bogomolov-and-relative-lehmer/PROOF-AUDIT.md) for the full claim-by-claim status across all 69 pages.
+
+## History
+
+The proofs were first written as drafts in `research/logarithmic-torsion/` of the Eidetic Arithmetic working repository on 13 December 2026 (UTC; the evening of 12 December, US Eastern time). The first draft, the supersingular-reduction argument behind Theorem A, is commit `9357e0a58`. The effective Bogomolov draft behind Theorem B is commit `8880713f8`, and the last, the thin-torsion draft behind Theorem F, is commit `f828c982a`. The drafts were assembled into this paper on 18 December 2026 (commit `4d58c08f4`).
+
+The Lean 4.36.0 library was added to the staging copy of this release in that repository on 18 December 2026 (commit `03eae8f0f`).
+
+## Build and verify
+
+Verify checksums, Lean 4.36.0 build, and axiom audit from a clean standalone clone:
+
+```sh
+bash scripts/verify.sh
+```
+
+Inside the monorepo with the shared Mathlib cache:
+
+```sh
+bash scripts/verify.sh --shared-packages ../../tools/lean/.lake/packages
+```
+
+Rebuild the 69-page PDF (three passes):
 
 ```sh
 cd papers/effective-bogomolov-and-relative-lehmer
@@ -38,6 +64,6 @@ pdflatex -interaction=nonstopmode -halt-on-error Frobenius-Rank-Bogomolov-Lehmer
 
 ## License
 
-Code and any future Lean formalization are distributed under the [MIT License](LICENSE). The manuscript (PDF and LaTeX source) is distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Code and Lean formalization are distributed under the [MIT License](LICENSE). The manuscript (PDF and LaTeX source) is distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 Part of the Eidetic Arithmetic release program.

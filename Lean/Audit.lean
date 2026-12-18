@@ -1,0 +1,64 @@
+import FrobeniusRankBogomolovLehmer
+
+-- Module 1: MonomialAndRank (Sections 2–3, 6.3, 9.1) — 13 unconditional declarations
+#print axioms FrobeniusRankBogomolovLehmer.hilbert_upper_sum_identity
+#print axioms FrobeniusRankBogomolovLehmer.choose_sub_add_le_pow
+#print axioms FrobeniusRankBogomolovLehmer.monomial_floor_division_degree
+#print axioms FrobeniusRankBogomolovLehmer.ideal_power_floor_division_degree
+#print axioms FrobeniusRankBogomolovLehmer.ideal_power_scaled_bound
+#print axioms FrobeniusRankBogomolovLehmer.sparse_packet_ceil_bound
+#print axioms FrobeniusRankBogomolovLehmer.precisionStep_mono
+#print axioms FrobeniusRankBogomolovLehmer.precision_contraction_reach_one
+#print axioms FrobeniusRankBogomolovLehmer.precision_contraction_iterate
+#print axioms FrobeniusRankBogomolovLehmer.frobenius_subpower_balance
+#print axioms FrobeniusRankBogomolovLehmer.harmonic_cluster_pigeonhole
+#print axioms FrobeniusRankBogomolovLehmer.harmonic_sum_le_one_add_log
+#print axioms FrobeniusRankBogomolovLehmer.level_selection_two_sided
+
+-- Module 2: BogomolovAndCRT (Sections 4–5, 7.4) — 10 unconditional declarations
+#print axioms FrobeniusRankBogomolovLehmer.bogomolov_frobenius_rank_ratio
+#print axioms FrobeniusRankBogomolovLehmer.split_product_rank_ratio
+#print axioms FrobeniusRankBogomolovLehmer.split_product_nef_coeffs
+#print axioms FrobeniusRankBogomolovLehmer.relative_division_degree_descent
+#print axioms FrobeniusRankBogomolovLehmer.split_product_height_bound
+#print axioms FrobeniusRankBogomolovLehmer.crt_prime_pigeonhole
+#print axioms FrobeniusRankBogomolovLehmer.crt_degree_drop_selection
+#print axioms FrobeniusRankBogomolovLehmer.crt_field_index_telescope
+#print axioms FrobeniusRankBogomolovLehmer.lehmer_product_rearrangement
+#print axioms FrobeniusRankBogomolovLehmer.infinitely_many_primes_p_part
+
+-- Module 3: MaximalConfigurations (Sections 6.1, 8, 9.3) — 11 unconditional declarations
+#print axioms FrobeniusRankBogomolovLehmer.pairEnergy_eq_half_sum
+#print axioms FrobeniusRankBogomolovLehmer.swap_energy_identity
+#print axioms FrobeniusRankBogomolovLehmer.extremal_tuple_cone_inequality
+#print axioms FrobeniusRankBogomolovLehmer.extremal_tuple_cone_inequality_on_set
+#print axioms FrobeniusRankBogomolovLehmer.extremal_tuple_difference_injective
+#print axioms FrobeniusRankBogomolovLehmer.cone_line_annihilates_vector
+#print axioms FrobeniusRankBogomolovLehmer.maximal_incidence_cancel_torsion
+#print axioms FrobeniusRankBogomolovLehmer.stabilizer_reduction_bound
+#print axioms FrobeniusRankBogomolovLehmer.gm_cyclic_cancellation
+#print axioms FrobeniusRankBogomolovLehmer.elliptic_elementary_divisor_reduction
+#print axioms FrobeniusRankBogomolovLehmer.intermediate_field_descent_E
+
+-- Module 4: SparsityAndCocycles (Sections 6.2, 7.3, 9) — 13 unconditional declarations
+#print axioms FrobeniusRankBogomolovLehmer.commutator_congruence_identity
+#print axioms FrobeniusRankBogomolovLehmer.cayley_hamilton_two_by_two
+#print axioms FrobeniusRankBogomolovLehmer.two_by_two_pow_divisibility
+#print axioms FrobeniusRankBogomolovLehmer.binomial_sum_valuation_bound
+#print axioms FrobeniusRankBogomolovLehmer.stabilizer_thickening_valuation
+#print axioms FrobeniusRankBogomolovLehmer.cocycle_extension_annihilator
+#print axioms FrobeniusRankBogomolovLehmer.cocycle_extension_kills_shift
+#print axioms FrobeniusRankBogomolovLehmer.family_stabilizer_well_defined
+#print axioms FrobeniusRankBogomolovLehmer.family_common_shift_law
+#print axioms FrobeniusRankBogomolovLehmer.family_exact_stabilizer
+#print axioms FrobeniusRankBogomolovLehmer.gauss_sparsity_lucas_bound
+#print axioms FrobeniusRankBogomolovLehmer.gauss_sparsity_lucas_choose_not_dvd
+#print axioms FrobeniusRankBogomolovLehmer.low_level_reduction_count
+
+-- Module 6: Paper (Headline Theorems A–F wired to FrobeniusRankFramework; zero custom axioms)
+#print axioms FrobeniusRankBogomolovLehmer.theorem_A
+#print axioms FrobeniusRankBogomolovLehmer.theorem_B
+#print axioms FrobeniusRankBogomolovLehmer.theorem_C
+#print axioms FrobeniusRankBogomolovLehmer.theorem_D
+#print axioms FrobeniusRankBogomolovLehmer.theorem_E
+#print axioms FrobeniusRankBogomolovLehmer.theorem_F
